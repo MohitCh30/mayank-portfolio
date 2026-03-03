@@ -64,13 +64,3 @@ Simply visit the live site:
    open index.html
    ```
    Or simply double-click `index.html` to view it in your default browser.
-
-## 📬 Contact
-
-- **Email:** [mayanknkashyap@gmail.com](mailto:mayanknkashyap@gmail.com)
-- **LinkedIn:** [linkedin.com/in/mayank-kashyap-62169426b](https://www.linkedin.com/in/mayank-kashyap-62169426b)
-- **Location:** Delhi Cantt, India
-
----
-
-> Built with ❤️ by Mayank Kashyap
