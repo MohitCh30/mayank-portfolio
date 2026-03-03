@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blogs – Mayank Kashyap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="experience.html">Experience</a>
+    <a href="blogs.html">Blogs</a>
+</nav>
+
+<h1 class="page-title">Blogs & Hear Me Out</h1>
+
+<div class="list-box">
+    <h2>Published Articles</h2>
+
+    <ul class="blog-list">
+
+        
+
+      <li>
+        <strong>Is Education Girls a Trend or a Genuine Movement?</strong><br>
+        <a href="https://medium.com/@mayanknkashyap/is-educating-girls-a-trend-or-a-genuine-movement-85f3d3cc441d" target="_blank">
+            https://medium.com/@mayanknkashyap/is-educating-girls-a-trend-or-a-genuine-movement-85f3d3cc441d
+        </a>
+    </li>
+    
+    <li>
+        <strong>Neha: The Girl Who Escaped the Matrix</strong><br>
+        <a href="https://medium.com/@mayanknkashyap/neha-the-girl-who-escaped-matrix-eedeefee9b29" target="_blank">
+            https://medium.com/@mayanknkashyap/neha-the-girl-who-escaped-matrix-eedeefee9b29
+        </a>
+    </li>
+    
+    <li>
+        <strong>Girl Child Education: Unseen Barriers and Path to Change</strong><br>
+        <a href="https://medium.com/@mayanknkashyap/girl-child-education-unseen-barriers-and-path-to-change-4feefd69b887" target="_blank">
+          https://medium.com/@mayanknkashyap/girl-child-education-unseen-barriers-and-path-to-change-4feefd69b887
+        </a>
+    </li>
+    
+    <li>
+        <strong>Diwali to Remember – Story of Aarav</strong><br>
+        <a href="https://medium.com/@mayanknkashyap/diwali-to-remember-the-story-of-aarav-e8415a916b49" target="_blank">
+            https://medium.com/@mayanknkashyap/diwali-to-remember-the-story-of-aarav-e8415a916b49
+        </a>
+    </li>
+    
+    </ul>
+</div>
+
+<div class="list-box">
+  <h2>Hear Me Out</h2>
+  <p>Say something…</p>
+
+  <!-- FORM -->
+  <form class="hear-form" onsubmit="addComment(event)">
+      <textarea id="commentBox" maxlength="80" placeholder="Type here (80 characters max)"></textarea>
+      <button type="submit">Submit</button>
+  </form>
+
+  <!-- COMMENTS SECTION -->
+  <div id="commentsSection" style="margin-top:20px;">
+      <!-- New comments will appear here -->
+  </div>
+</div>
+
+<script>
+function addComment(event) {
+    event.preventDefault(); // stop page reload
+
+    const textarea = document.getElementById("commentBox");
+    const text = textarea.value.trim();
+
+    if (text === "") return; // don't add empty comments
+
+    // Create a new comment block
+    const comment = document.createElement("div");
+    comment.style.padding = "10px";
+    comment.style.marginBottom = "10px";
+    comment.style.border = "1px solid #ccc";
+    comment.style.borderRadius = "8px";
+    comment.style.background = "#f9f9f9";
+    comment.style.fontSize = "15px";
+
+    // Add text to comment
+    comment.innerHTML = `
+        <strong>Anonymous:</strong><br>
+        ${text}
+    `;
+
+    // Append comment to comments section
+    document.getElementById("commentsSection").appendChild(comment);
+
+    // Clear textbox after posting
+    textarea.value = "";
+}
+</script>
+
+
+
+</body>
+</html>
